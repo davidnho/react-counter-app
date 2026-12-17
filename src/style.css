@@ -27,6 +27,14 @@ h1 { margin: 0; font-size: 32px; }
 .primary { color: #fff; background: #0f766e; }
 .secondary { color: #24534f; background: #e8f5f3; border-color: #cce8e3; }
 .reset { width: 100%; margin-top: 12px; color: #526170; background: #fff; border-color: #dce3e9; }
+.step-picker { margin: 0 0 18px; padding: 0; border: 0; }
+.step-picker legend { margin: 0 auto 8px; color: #667482; font-size: 12px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; }
+.step-options { display: inline-flex; gap: 4px; padding: 4px; background: #f3f6f8; border: 1px solid #e4eaf0; border-radius: 12px; }
+.step-option { position: relative; cursor: pointer; }
+.step-option input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.step-option span { display: block; min-width: 48px; padding: 8px 14px; border-radius: 8px; color: #526170; font-weight: 700; font-variant-numeric: tabular-nums; transition: background .15s ease, color .15s ease; }
+.step-option input:checked + span { color: #fff; background: #0f766e; }
+.step-option input:focus-visible + span { outline: 3px solid #99f6e4; outline-offset: 2px; }
 .status { margin: 22px 0 0; color: #74818e; font-size: 13px; }
 footer { margin-top: 22px; color: #87929e; font-size: 12px; }
 @media (max-width: 420px) {
