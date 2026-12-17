@@ -27,6 +27,15 @@ h1 { margin: 0; font-size: 32px; }
 .primary { color: #fff; background: #0f766e; }
 .secondary { color: #24534f; background: #e8f5f3; border-color: #cce8e3; }
 .reset { width: 100%; margin-top: 12px; color: #526170; background: #fff; border-color: #dce3e9; }
+.button:disabled { opacity: .45; cursor: not-allowed; filter: none; transform: none; }
+.limits { margin: 20px 0 0; padding: 14px 16px 16px; border: 1px solid #e4eaf0; border-radius: 12px; text-align: left; }
+.limits legend { padding: 0 6px; color: #526170; font-size: 12px; font-weight: 700; }
+.limits-row { display: flex; gap: 10px; }
+.limit-field { flex: 1; display: flex; flex-direction: column; gap: 6px; color: #667482; font-size: 13px; }
+.limit-field input { width: 100%; padding: 9px 11px; font: inherit; color: #17212b; border: 1px solid #dce3e9; border-radius: 8px; }
+.limit-field input:focus-visible { outline: 3px solid #99f6e4; outline-offset: 1px; border-color: #0f766e; }
+.limit-field input[aria-invalid="true"] { border-color: #c2410c; }
+.limits-error { margin: 10px 0 0; color: #c2410c; font-size: 13px; }
 .status { margin: 22px 0 0; color: #74818e; font-size: 13px; }
 footer { margin-top: 22px; color: #87929e; font-size: 12px; }
 @media (max-width: 420px) {
