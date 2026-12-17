@@ -27,6 +27,8 @@ h1 { margin: 0; font-size: 32px; }
 .primary { color: #fff; background: #0f766e; }
 .secondary { color: #24534f; background: #e8f5f3; border-color: #cce8e3; }
 .reset { width: 100%; margin-top: 12px; color: #526170; background: #fff; border-color: #dce3e9; }
+.shortcut-hint { margin: 18px 0 0; color: #667482; font-size: 13px; line-height: 1.8; }
+.shortcut-hint kbd { display: inline-block; min-width: 22px; padding: 1px 6px; color: #24534f; background: #e8f5f3; border: 1px solid #cce8e3; border-bottom-width: 2px; border-radius: 5px; font-family: inherit; font-size: 12px; font-weight: 700; line-height: 1.4; }
 .status { margin: 22px 0 0; color: #74818e; font-size: 13px; }
 footer { margin-top: 22px; color: #87929e; font-size: 12px; }
 @media (max-width: 420px) {
