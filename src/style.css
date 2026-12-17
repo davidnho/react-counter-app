@@ -29,6 +29,20 @@ h1 { margin: 0; font-size: 32px; }
 .reset { width: 100%; margin-top: 12px; color: #526170; background: #fff; border-color: #dce3e9; }
 .status { margin: 22px 0 0; color: #74818e; font-size: 13px; }
 footer { margin-top: 22px; color: #87929e; font-size: 12px; }
+.history { margin-top: 26px; padding-top: 22px; border-top: 1px solid #e4eaf0; text-align: left; }
+.history-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.history-header h2 { margin: 0; font-size: 15px; }
+.undo { padding: 8px 13px; font-size: 14px; color: #24534f; background: #e8f5f3; border-color: #cce8e3; }
+.undo:disabled { color: #9aa5af; background: #f3f6f8; border-color: #e4eaf0; cursor: not-allowed; filter: none; transform: none; }
+.history-empty { margin: 0; color: #74818e; font-size: 14px; line-height: 1.5; }
+.history-list { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.history-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; font-size: 14px; background: #f7f9fa; border-radius: 9px; }
+.history-item:first-child { background: #e8f5f3; }
+.history-label { font-weight: 700; color: #34424f; }
+.history-values { display: flex; align-items: center; gap: 10px; color: #667482; font-variant-numeric: tabular-nums; }
+.history-delta { min-width: 34px; text-align: right; font-weight: 700; }
+.history-delta.up { color: #0f766e; }
+.history-delta.down { color: #b45309; }
 @media (max-width: 420px) {
   .counter-card { padding: 28px 20px; }
   .button-row .button { flex: 1; }
