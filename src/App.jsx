@@ -1,7 +1,26 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+
+const COUNT_STORAGE_KEY = "react-counter-app:count";
+
+function loadSavedCount() {
+  try {
+    const savedCount = Number(window.localStorage.getItem(COUNT_STORAGE_KEY));
+    return Number.isFinite(savedCount) ? savedCount : 0;
+  } catch {
+    return 0;
+  }
+}
 
 export default function App() {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(loadSavedCount);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(COUNT_STORAGE_KEY, String(count));
+    } catch {
+      // Storage can be unavailable (e.g. private mode); the counter still works in memory.
+    }
+  }, [count]);
 
   function increaseCount() {
     setCount((currentCount) => currentCount + 1);
