@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 export default function App() {
   const [count, setCount] = useState(0);
@@ -18,6 +19,7 @@ export default function App() {
   return (
     <main className="page">
       <section className="counter-card">
+        <ThemeToggle />
         <p className="eyebrow">REACT BEGINNER PROJECT 01</p>
         <h1>Counter App</h1>
         <p className="subtitle">
